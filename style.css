@@ -1,0 +1,334 @@
+
+/* GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* EN-TETE */
+header {
+    background-color: #151a18;
+    color: white;
+    padding: 20px 5%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* LOGO */
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #00c853;
+}
+
+/* MENU */
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #00c853;
+}
+
+/* PANIER */
+.panier {
+    background-color: #00c853;
+    color: white;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* ACCUEIL */
+main {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+main h1 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+main p {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+main button {
+    background-color: #00c853;
+    color: white;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+/* SECTION PRODUITS */
+
+#produits {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+#produits h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.description {
+    color: #666;
+    margin-bottom: 35px;
+}
+
+/* CONTENEUR DES CARTES */
+
+.conteneur-produits {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+
+
+.carte {
+    background-color: white;
+    width: 250px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.carte:hover {
+    transform: translateY(-8px);
+}
+
+
+
+.carte img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+
+
+.carte h3 {
+    margin: 15px 0;
+    font-size: 18px;
+}
+
+
+
+.carte p {
+    color: #00a846;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+
+
+.carte button {
+    background-color: #00c853;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.carte button:hover {
+    background-color: #008f3b;
+}
+
+
+
+/* FOOTER SALIKASPORT */
+
+.footer-salikasport {
+    background: #111;
+    color: white;
+    padding: 45px 7% 15px;
+    font-family: Arial, sans-serif;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-section h2 {
+    color: white;
+    font-size: 25px;
+}
+
+.footer-section h2 span {
+    color:green;
+}
+
+.footer-section h3 {
+    color:green;
+    margin-bottom: 18px;
+}
+
+.footer-section p {
+    color: #ccc;
+    line-height: 1.7;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 12px;
+    color: #ccc;
+}
+
+.footer-section a {
+    color: #ccc;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-section a:hover {
+    color: #ff7900;
+    padding-left: 5px;
+}
+
+.footer-bottom {
+    border-top: 1px solid #444;
+    text-align: center;
+    margin-top: 35px;
+    padding-top: 15px;
+    color: #aaa;
+}
+
+/* VERSION MOBILE */
+
+@media (max-width: 768px) {
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
+/* CONNEXION SALIKASPORT */
+
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #111;
+    padding: 20px;
+}
+
+.login-box {
+    background: white;
+    width: 100%;
+    max-width: 420px;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.3);
+}
+
+.login-box h1 {
+    text-align: center;
+    color: #111;
+    font-size: 30px;
+}
+
+.login-box h1 span {
+    color: #ff7900;
+}
+
+.login-box h2,
+.login-box p {
+    text-align: center;
+}
+
+.login-box label {
+    display: block;
+    margin-top: 18px;
+    font-weight: bold;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 13px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    background: #ff7900;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.login-box button:hover {
+    background: #e56800;
+}
+
+.inscription {
+    margin-top: 20px;
+}
+
+.inscription a,
+.retour {
+    color: #f07800;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.retour {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+}
